@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holme Bengt — KI-Automatisierung</title>
+  <meta name="description" content="KI-Automatisierung für dein Business: mehr Produktivität, weniger Routine-Kosten, nichts vergessen, Umsatz zurückholen.">
+  <meta name="robots" content="noindex,nofollow">
+  <script>!function(){var t=localStorage.getItem('hb-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}()</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dezenter Hintergrund-Verlauf: fest, hinter allem, kein Halo -->
+  <div class="bg-radial" aria-hidden="true"></div>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="#" aria-label="Holme Bengt">
+        <img src="logo-nav.png" alt="HB" class="nav-logo-img">
+        <img src="logo-nav-dark.png" alt="HB" class="nav-logo-img-light">
+      </a>
+      <div class="nav-controls">
+        <button class="theme-btn" onclick="toggleTheme()" aria-label="Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="lang-btn" onclick="toggleLang()" aria-label="Language"><span id="lang-flag"></span><span id="lang-label"></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="shell">
+      <p class="eyebrow reveal" data-i18n="heroEyebrow">KI-Automatisierung für dein Business</p>
+      <h1 class="reveal" data-i18n-html="heroTitle"></h1>
+      <p class="sub reveal" data-i18n="heroSub"></p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="#kontakt" data-i18n="heroPrimary"></a>
+        <a class="btn ghost" href="#weg" data-i18n="heroGhost"></a>
+      </div>
+    </div>
+    <figure class="hero-media shell reveal">
+      <img src="assets/banner-hero.webp" alt="Holme Bengt" width="1920" height="618" loading="eager" decoding="async">
+    </figure>
+  </header>
+
+  <main>
+    <!-- Zahlen-Band -->
+    <section class="section stats-section">
+      <div class="shell">
+        <div class="stats-band reveal">
+          <div class="stat"><span class="stat-value" data-i18n="s1v"></span><span class="stat-label" data-i18n="s1l"></span></div>
+          <div class="stat"><span class="stat-value" data-i18n="s2v"></span><span class="stat-label" data-i18n="s2l"></span></div>
+          <div class="stat"><span class="stat-value" data-i18n="s3v"></span><span class="stat-label" data-i18n="s3l"></span></div>
+          <div class="stat"><span class="stat-value" data-i18n="s4v"></span><span class="stat-label" data-i18n="s4l"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Das Problem (pinned conveyor: 4 nummerierte Karten) -->
+    <section class="problem section" id="problem">
+      <div class="shell">
+        <div class="head reveal">
+          <p class="eyebrow" data-i18n="probEyebrow"></p>
+          <h2 data-i18n-html="probTitle"></h2>
+          <p class="head-sub" data-i18n="probSub"></p>
+        </div>
+      </div>
+      <div class="stack-wrap" id="stackWrap">
+        <div class="stack-stage">
+          <div class="stack-inner">
+            <div class="stack-card">
+              <span class="stack-num">01</span>
+              <div class="stack-copy">
+                <h4 data-i18n="pr1t"></h4>
+                <p data-i18n="pr1d"></p>
+              </div>
+            </div>
+            <div class="stack-card">
+              <span class="stack-num">02</span>
+              <div class="stack-copy">
+                <h4 data-i18n="pr2t"></h4>
+                <p data-i18n="pr2d"></p>
+              </div>
+            </div>
+            <div class="stack-card">
+              <span class="stack-num">03</span>
+              <div class="stack-copy">
+                <h4 data-i18n="pr3t"></h4>
+                <p data-i18n="pr3d"></p>
+              </div>
+            </div>
+            <div class="stack-card">
+              <span class="stack-num">04</span>
+              <div class="stack-copy">
+                <h4 data-i18n="pr4t"></h4>
+                <p data-i18n="pr4d"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Was ich automatisiere (1 breite Feature-Karte + 2 schmale) -->
+    <section class="section" id="was">
+      <div class="shell">
+        <div class="head reveal">
+          <p class="eyebrow" data-i18n="whatEyebrow"></p>
+          <h2 data-i18n-html="whatTitle"></h2>
+          <p class="head-sub" data-i18n="whatSub"></p>
+        </div>
+
+        <div class="featured-band reveal">
+          <div class="fb-media">
+            <img src="assets/cta-p5.webp" alt="" loading="lazy" decoding="async">
+          </div>
+          <div class="fb-copy">
+            <span class="num">01</span>
+            <h3 data-i18n="c1t"></h3>
+            <p data-i18n="c1d"></p>
+          </div>
+        </div>
+
+        <div class="half-grid">
+          <article class="half-card reveal">
+            <div class="hc-media">
+              <img src="assets/cta-p1.webp" alt="" loading="lazy" decoding="async">
+            </div>
+            <span class="num">02</span>
+            <h3 data-i18n="c2t"></h3>
+            <p data-i18n="c2d"></p>
+          </article>
+          <article class="half-card reveal">
+            <div class="hc-media">
+              <img src="assets/portfolio-preview.webp" alt="" loading="lazy" decoding="async">
+            </div>
+            <span class="num">03</span>
+            <h3 data-i18n="c3t"></h3>
+            <p data-i18n="c3d"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wort-für-Wort-Quote (pinned, blur → sharp) -->
+    <section class="quote-wrap" id="quote">
+      <div class="quote-stage">
+        <p class="quote-text" id="quoteText" data-i18n="quote"></p>
+      </div>
+    </section>
+
+    <!-- Die Systeme (nummeriert, Scroll-Fill-Linie) -->
+    <section class="section" id="systeme">
+      <div class="shell">
+        <div class="head reveal">
+          <p class="eyebrow" data-i18n="sysEyebrow"></p>
+          <h2 data-i18n-html="sysTitle"></h2>
+          <p class="head-sub" data-i18n="sysSub"></p>
+        </div>
+
+        <div class="sys-timeline" id="sysTimeline">
+          <div class="sys-track"></div>
+          <div class="sys-fill" id="sysFill"></div>
+
+          <div class="sys-item">
+            <div class="sys-dot"><span>01</span></div>
+            <div class="sys-body">
+              <div class="sys-copy">
+                <div class="sys-tag" data-i18n="sy1t"></div>
+                <h4 data-i18n="sy1h"></h4>
+                <p data-i18n="sy1d"></p>
+              </div>
+              <div class="sys-media"><img src="assets/cta-p2.webp" alt="" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+
+          <div class="sys-item rev">
+            <div class="sys-dot"><span>02</span></div>
+            <div class="sys-body">
+              <div class="sys-copy">
+                <div class="sys-tag" data-i18n="sy2t"></div>
+                <h4 data-i18n="sy2h"></h4>
+                <p data-i18n="sy2d"></p>
+              </div>
+              <div class="sys-media"><img src="assets/cta-p3.webp" alt="" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+
+          <div class="sys-item">
+            <div class="sys-dot"><span>03</span></div>
+            <div class="sys-body">
+              <div class="sys-copy">
+                <div class="sys-tag" data-i18n="sy3t"></div>
+                <h4 data-i18n="sy3h"></h4>
+                <p data-i18n="sy3d"></p>
+              </div>
+              <div class="sys-media"><img src="assets/cta-p4.webp" alt="" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+
+          <div class="sys-item rev">
+            <div class="sys-dot"><span>04</span></div>
+            <div class="sys-body">
+              <div class="sys-copy">
+                <div class="sys-tag" data-i18n="sy4t"></div>
+                <h4 data-i18n="sy4h"></h4>
+                <p data-i18n="sy4d"></p>
+              </div>
+              <div class="sys-media"><img src="assets/salary-preview.webp" alt="" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Der Weg (Timeline) -->
+    <section class="section" id="weg">
+      <div class="shell-narrow">
+        <div class="head reveal">
+          <p class="eyebrow" data-i18n="wayEyebrow"></p>
+          <h2 data-i18n-html="wayTitle"></h2>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="tl-track"></div>
+          <div class="tl-fill" id="tlFill"></div>
+
+          <div class="tl-step">
+            <div class="tl-pin">1</div>
+            <div class="tl-body">
+              <div class="tl-tag" data-i18n="step1tag"></div>
+              <h4 data-i18n="step1t"></h4>
+              <p data-i18n="step1d"></p>
+            </div>
+          </div>
+          <div class="tl-step">
+            <div class="tl-pin">2</div>
+            <div class="tl-body">
+              <div class="tl-tag" data-i18n="step2tag"></div>
+              <h4 data-i18n="step2t"></h4>
+              <p data-i18n="step2d"></p>
+            </div>
+          </div>
+          <div class="tl-step">
+            <div class="tl-pin">3</div>
+            <div class="tl-body">
+              <div class="tl-tag" data-i18n="step3tag"></div>
+              <h4 data-i18n="step3t"></h4>
+              <p data-i18n="step3d"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wer ich bin -->
+    <section class="section" id="ueber">
+      <div class="shell">
+        <div class="about reveal">
+          <div class="about-media">
+            <img src="assets/avatar.jpg" alt="Holme Bengt" loading="lazy" decoding="async">
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow" data-i18n="whoEyebrow"></p>
+            <h2 data-i18n="whoTitle"></h2>
+            <p class="about-body" data-i18n="whoBody"></p>
+          </div>
+        </div>
+
+        <div class="head reveal results-head">
+          <p class="eyebrow" data-i18n="resultsEyebrow"></p>
+          <h2 data-i18n-html="resultsTitle"></h2>
+        </div>
+        <figure class="result-band reveal">
+          <img src="assets/design-preview.webp" alt="" loading="lazy" decoding="async">
+          <figcaption data-i18n="resultsCap"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" id="kontakt">
+      <div class="shell">
+        <div class="cta-card reveal">
+          <h2 data-i18n-html="ctaTitle"></h2>
+          <p data-i18n="ctaDesc"></p>
+          <a class="btn" href="mailto:kontakt@holmebengt.com" data-i18n="ctaBtn"></a>
+          <a class="mail-link" href="mailto:kontakt@holmebengt.com">kontakt@holmebengt.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-brand" data-i18n="footerBrand"></span>
+      <span class="footer-copy" data-i18n="footerCopy"></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
